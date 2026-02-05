@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="./task2.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Student Management System</h1>
+    </header>
+
+    <main>
+      <section>
+        <h2>Add Student</h2>
+        <form id="studentForm">
+          <input type="text" id="name" placeholder="Student Name" />
+          <input type="number" id="marks" placeholder="Marks" />
+          <button type="submit">Add Student</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Student Records</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Marks</th>
+              <th>Grade</th>
+            </tr>
+          </thead>
+          <tbody id="studentTable"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Student Management</p>
+    </footer>
+    <script src="./task2.js"></script>
+  </body>
+</html>

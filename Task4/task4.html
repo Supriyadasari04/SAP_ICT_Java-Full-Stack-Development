@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sampradaya Tiffin Center | Authentic Telugu Meals | Vanasthalipuram, Hyderabad</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./task4.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="contact-info">
+                <span><i class="fas fa-map-marker-alt"></i> Vanasthalipuram, Hyderabad, Telangana</span>
+                <span><i class="fas fa-phone"></i> +91 98765 43210</span>
+                <span><i class="fas fa-clock"></i> Open: 7 AM - 10 PM</span>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="logo-container">
+                <div class="logo">S</div>
+                <div class="logo-text">
+                    <h1>Sampradaya Tiffin Center</h1>
+                    <p>Authentic Telugu Cuisine Since 2005</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="cart-icon" id="cart-toggle">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1565299585323-38d6b0865b47?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1980&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1971&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80')"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h2>Authentic Telugu Tiffins & Meals</h2>
+            <p>Experience the true taste of Andhra & Telangana cuisine at Sampradaya Tiffin Center. Fresh, homemade food served with traditional hospitality.</p>
+            <a href="#menu" class="cta-button">Order Now <i class="fas fa-utensils"></i></a>
+        </div>
+    </section>
+
+    <div class="container">
+        <main>
+            <section class="about-section" id="about">
+                <h2 class="section-title">About Sampradaya Tiffin Center</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Established in 2005, Sampradaya Tiffin Center has been serving authentic Telugu cuisine to the people of Vanasthalipuram and surrounding areas for nearly two decades.</p>
+                        <p>Our founder, Mr. Rajesh Kumar, started this humble tiffin center with a vision to bring traditional home-cooked meals to busy professionals and families. Today, we serve over 500 customers daily with our freshly prepared dishes.</p>
+                        <p>We specialize in Andhra-style spicy dishes, traditional breakfast items, and authentic Telangana meals. All our food is prepared with locally sourced ingredients and traditional recipes passed down through generations.</p>
+                        <p><strong>Timings:</strong> 7:00 AM - 10:00 PM (All days)</p>
+                        <p><strong>Specialties:</strong> Gongura Pickle, Chepala Pulusu, Hyderabadi Biryani, Andhra Meals</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Sampradaya Tiffin Center Interior">
+                    </div>
+                </div>
+            </section>
+            <section class="menu-section" id="menu">
+                <h2 class="section-title">Our Menu</h2>
+                
+                <div class="category-filter">
+                    <button class="category-btn active" data-category="all">All Items</button>
+                    <button class="category-btn" data-category="breakfast">Breakfast</button>
+                    <button class="category-btn" data-category="meals">Meals</button>
+                    <button class="category-btn" data-category="tiffins">Tiffins</button>
+                    <button class="category-btn" data-category="curries">Curries</button>
+                    <button class="category-btn" data-category="sweets">Sweets</button>
+                </div>
+                
+                <div class="menu-grid" id="menu-items">
+                </div>
+            </section>
+            <section class="reviews-section" id="reviews">
+                <h2 class="section-title">Customer Reviews</h2>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-name">Ramesh Kumar</div>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p>"Best Andhra meals in Hyderabad! The Gongura chicken is absolutely authentic. Been coming here for 5 years now."</p>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-name">Priya Sharma</div>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                        <p>"Their breakfast idlis are the softest I've ever had. Perfect with their spicy chutney. Highly recommended!"</p>
+                    </div>
+                    
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-name">Suresh Reddy</div>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p>"Authentic Telangana flavors. The biryani on Saturdays is a must-try. Great value for money and excellent taste."</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    
+        <aside class="cart-sidebar">
+            <div class="cart-header">
+                <h3 class="cart-title">Your Order</h3>
+                <button class="clear-cart" id="clear-cart">
+                    <i class="fas fa-trash-alt"></i> Clear All
+                </button>
+            </div>
+            
+            <div class="cart-items" id="cart-items">
+                <div class="cart-empty">
+                    <i class="fas fa-shopping-cart"></i>
+                    <p>Your cart is empty</p>
+                    <p>Add items from the menu</p>
+                </div>
+            </div>
+            
+            <div class="order-summary">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₹0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>GST (5%)</span>
+                    <span id="tax">₹0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span id="delivery">₹30.00</span>
+                </div>
+                <div class="summary-row summary-total">
+                    <span>Total</span>
+                    <span id="total">₹30.00</span>
+                </div>
+                
+                <button class="cta-button checkout-btn" id="checkout-btn">
+                    <i class="fas fa-check-circle"></i> Place Order
+                </button>
+                <p style="text-align: center; margin-top: 10px; font-size: 0.9rem; color: #666;">Free delivery on orders above ₹300</p>
+            </div>
+        </aside>
+    </div>
+
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-message">Item added to cart!</span>
+    </div>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Sampradaya Tiffin Center</h3>
+                <p>Established in 2005, we serve authentic Telugu cuisine with traditional recipes and fresh ingredients. Experience the real taste of Andhra and Telangana.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Shop No. 12, Main Road, Vanasthalipuram, Hyderabad, Telangana - 500070</li>
+                    <li><i class="fas fa-phone"></i> +91 98765 43210, +91 98765 43211</li>
+                    <li><i class="fas fa-envelope"></i> info@sampradayatiffin.com</li>
+                    <li><i class="fas fa-clock"></i> Open: 7:00 AM - 10:00 PM (All Days)</li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#reviews">Customer Reviews</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Delivery Areas</h3>
+                <ul>
+                    <li>Vanasthalipuram</li>
+                    <li>LB Nagar</li>
+                    <li>Chandanagar</li>
+                    <li>Kothapet</li>
+                    <li>Dilsukhnagar</li>
+                    <li>Hayathnagar</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2023 Sampradaya Tiffin Center. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary-color);"></i> for food lovers</p>
+        </div>
+    </footer>
+    <script src="./task4.js"></script>
+</body>
+</html>
